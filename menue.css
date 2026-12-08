@@ -1,11 +1,18 @@
+html{
+    scrollbar-width: none;
+}
+
 body{
-    font-family: "sans", sans-serif;
+    font-family: "Commissioner", sans-serif;   
     margin: 0px;
     background-color: rgba(250, 235, 215, 0.25);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     margin: 0;
+    line-height: 20px;
+
+    min-width: 800px;
 }
 
 
@@ -14,6 +21,7 @@ body{
     position: sticky;
     width: 100%;
     background-color: rgb(40,40,40);
+    z-index: 1000;
 }
 
 .Menu ul{
@@ -34,6 +42,10 @@ body{
     padding: 15px 20px;
 }
 
+.Menu a:hover{
+    color: #ff9901;
+}
+
 .Menu li{
     float: left;
 }
@@ -50,6 +62,10 @@ body{
 .Main {
     flex: 1;
     margin: 10px;
+}
+
+.Main h1{
+    line-height: 50px;
 }
 
 footer {
@@ -95,6 +111,17 @@ footer a{
     display: block;
 }
 
+footer a:hover{
+    color: #ff9901;
+}
+
+footer c0{
+    color: rgb(230, 160, 70);
+}
+
+footer c1{
+    color: rgb(220, 170, 105);
+}
 
 .logos li{
     list-style-type: none;

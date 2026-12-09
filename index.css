@@ -87,22 +87,6 @@
 }
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 .Cards {
     display: grid;
     grid-template-columns: repeat(auto-fill, 250px);
@@ -138,37 +122,6 @@
 .Cards div:hover {
     box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
 }
-
-
-.ProjectDescription{
-    border-radius: 0px 0px 10px 10px;
-    background-color: none;
-    flex: 1;
-    position: relative;
-    padding: 10px;
-}
-
-.ProjectDescription h2 {
-    margin: 20px auto;
-    color: rgb(50, 50, 50);
-}
-
-.ProjectDescription p{
-    color: rgb(60, 60, 60);
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 .ProjectsContainer {

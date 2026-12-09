@@ -1,12 +1,65 @@
-.Main h1{    
-    margin: 20px 20px 40px 40px;
-    padding: 10px 10px 0px 10px;
-    width: 350px;
-    border-bottom: 5px solid #e88a5f;
-    color: rgb(40,40,40);
+.Intro {    
+    display: flex;
+    justify-content: space-evenly;
+    background-color: rgb(40,40,40);
+    padding: 50px 0px 100px 0px;
+} 
+
+.Intro img {
+    margin: 45px;
+    background-color: #E8825F;
+    padding: 10px;
+    border-radius: 1000px;
 }
 
-.Proj h1{    
+.Intro h1{
+    color: #e9a383;
+}
+
+.Intro h1:hover{
+    color: #E8825F;
+}
+
+
+.Intro p {
+    color: antiquewhite;
+}
+
+.Intro h4{
+    margin: 0px;
+}
+
+#internal_project {
+    color:#e97946;
+    padding: 10px 20px;
+    border-radius: 15px;
+    background-color: antiquewhite;
+    margin: 0px;
+    margin-right: 10px;    
+    transition: box-shadow 0.3s ease;
+}
+
+#internal_contact {
+    color: rgb(255, 226, 188);
+    padding: 10px 20px;
+    border-radius: 15px;
+    background-color: rgb(55, 55, 55);
+    margin: 0px;
+    margin-left: 10px;
+    transition: box-shadow 0.3s ease;
+}
+
+.Intro a:hover {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+}
+
+#Proj {
+    background-color: rgb(40,40,40); 
+    display: flex; 
+    flex-direction: column;
+}
+
+#Proj h1{    
     margin: 20px 20px 40px 40px;
     padding: 10px 10px 0px 10px;
     width: 200px;
@@ -43,7 +96,7 @@
 }
 
 .Project:hover h2{    
-    color: #e97946;
+    color: #E8825F;
 
 }
 

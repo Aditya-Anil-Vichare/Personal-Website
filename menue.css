@@ -1,16 +1,17 @@
 html{
     scrollbar-width: none;
+    cursor: default;
 }
 
 body{
     font-family: "Commissioner", sans-serif;   
     margin: 0px;
-    background-color: rgba(250, 235, 215, 0.25);
+    background-color: rgb(255, 235, 210, 0.75);
     min-height: 100vh;
     display: flex;
     flex-direction: column;
     margin: 0;
-    line-height: 20px;
+    line-height: 22.5px;
 
     min-width: 800px;
 }
@@ -43,6 +44,7 @@ body{
 }
 
 .Menu a:hover{
+    font-weight: bold;
     color: #ff9901;
 }
 
@@ -61,7 +63,6 @@ body{
 
 .Main {
     flex: 1;
-    margin: 10px;
 }
 
 .Main h1{
@@ -70,7 +71,7 @@ body{
 
 footer {
     display: flex;
-    justify-content: space-evenly;
+    justify-content: space-around;
     color: antiquewhite;
     width: 100%;
     background-color: rgb(40,40,40);
@@ -78,17 +79,15 @@ footer {
 
 
 footer div{
-    bottom: 0;
     display: flex;
-    justify-content: space-around;
     margin: 0px;
     padding: 10px;
+    display: inline;
 }
-
 
 footer div div{
     padding: 0px;
-    display: inline;
+    margin: 0px;
 }
 
 footer ul {
@@ -96,6 +95,8 @@ footer ul {
     flex-direction: column;
     justify-content: space-evenly;
     padding: 0px;
+    margin: 0px;
+    height: 100%;
 }
 
 footer li{
@@ -112,6 +113,7 @@ footer a{
 }
 
 footer a:hover{
+    font-weight: bold;
     color: #ff9901;
 }
 
@@ -125,4 +127,12 @@ footer c1{
 
 .logos li{
     list-style-type: none;
+}
+
+
+footer h2{
+    margin: 25px 0px;
+}
+footer h4{
+    margin: 10px 0px;
 }

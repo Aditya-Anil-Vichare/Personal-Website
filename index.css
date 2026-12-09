@@ -1,9 +1,62 @@
-.Main h1{
-    margin: 10px;
+.Main h1{    
+    margin: 20px 20px 40px 40px;
     padding: 10px 10px 0px 10px;
-
-    color: rgb(60, 60, 60);
-
     width: 250px;
     border-bottom: 5px solid rgb(255, 210, 160);
+}
+
+.ProjectsContainer {
+    display: flex;
+    justify-content: space-evenly;
+    overflow: auto;
+    scrollbar-width: none;
+    padding: 10px 30px 30px 30px;
+    margin-right: 0px;
+    gap: 10px;
+
+}
+
+.Project{
+    display: flex;
+    flex-direction: column;
+    min-width: 320px;
+    max-width: 320px;
+    height: 450px;
+    border-radius: 12.5px;
+    margin: 5px;
+    transition: box-shadow 0.3s ease;
+    border: none;
+
+}
+
+.Project:hover {
+    box-shadow: 0 20px 20px rgba(0, 0, 0, 0.2);
+}
+
+.Project img{
+    border-radius: 10px 10px 0px 0px;
+}
+
+.ProjectDescription{
+    border-radius: 0px 0px 10px 10px;
+    background-color: rgb(55, 55, 55);
+    flex: 1;
+    position: relative;
+    padding: 15px;
+}
+
+.ProjectDescription h2 {
+    color: rgb(255, 220, 160);
+    margin: 20px auto;
+}
+
+.ProjectDescription p{
+    color: antiquewhite;
+}
+
+.GitHub_Logo{
+    position: absolute;
+    bottom: 0;
+    height: 25px;
+    margin-bottom: 10px;
 }

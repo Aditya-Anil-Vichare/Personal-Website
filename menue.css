@@ -21,8 +21,9 @@ body{
     top: 0;
     position: sticky;
     width: 100%;
-    background-color: rgb(40,40,40);
+    background-color: rgb(30,30,30);
     z-index: 1000;
+    color: antiquewhite;
 }
 
 .Menu ul{
@@ -45,7 +46,26 @@ body{
 
 .Menu a:hover{
     font-weight: bold;
-    color: #ff9901;
+    color: #e9a383;
+}
+
+.Name a{
+    color: antiquewhite;    
+    text-align: center;
+    text-decoration: none;
+    display: flex;
+    justify-content: center;
+}
+
+.Name h2 {
+    margin: 0px;
+    line-height: 40px;
+    margin-left: 20px;
+}
+
+.Name a:hover{
+    font-weight: bold;
+    color: #e88a5f;
 }
 
 .Menu li{
@@ -74,7 +94,7 @@ footer {
     justify-content: space-around;
     color: antiquewhite;
     width: 100%;
-    background-color: rgb(40,40,40);
+    background-color: rgb(30,30,30);
 }
 
 
@@ -114,15 +134,15 @@ footer a{
 
 footer a:hover{
     font-weight: bold;
-    color: #ff9901;
+    color: #e9a383;
 }
 
 footer c0{
-    color: rgb(230, 160, 70);
+    color: #e88a5f;
 }
 
 footer c1{
-    color: rgb(220, 170, 105);
+    color: #e9a383;
 }
 
 .logos li{

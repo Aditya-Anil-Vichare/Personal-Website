@@ -1,11 +1,9 @@
 .Main h1{
     margin: 20px 20px 20px 40px;
     padding: 10px 10px 0px 10px;
-
-    color: rgb(60, 60, 60);
-
-    width: 250px;
-    border-bottom: 5px solid rgb(255, 210, 160);
+    color: rgb(40, 40, 40);
+    width: 200px;
+    border-bottom: 5px solid #e88a5f;
 }
 
 .ProjectsContainer {
@@ -46,6 +44,11 @@
 
 .ProjectDescription h2 {
     margin: 20px auto;
+    color: rgb(50, 50, 50);
+}
+
+.ProjectDescription p{
+    color: rgb(60, 60, 60);
 }
 
 .GitHub_Logo{

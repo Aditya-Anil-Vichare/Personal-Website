@@ -2,13 +2,13 @@
     display: flex;
     justify-content: space-evenly;
     background-color: rgb(40,40,40);
-    padding: 50px 0px 100px 0px;
+    padding: 50px 0px 70px 0px;
 } 
 
 .Intro img {
     margin: 45px;
     background-color: #E8825F;
-    padding: 10px;
+    padding: 20px;
     border-radius: 1000px;
 }
 
@@ -23,6 +23,7 @@
 
 .Intro p {
     color: antiquewhite;
+    margin: 15px 0px;
 }
 
 .Intro h4{
@@ -49,9 +50,13 @@
     transition: box-shadow 0.3s ease;
 }
 
-.Intro a:hover {
-    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+#internal_project:hover {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.6);
 }
+#internal_contact:hover {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.225);
+}
+
 
 #Proj {
     background-color: rgb(40,40,40); 
@@ -67,6 +72,105 @@
     border-bottom: 5px solid #E8825F;
 }
 
+.About {    
+    padding: 50px;
+    padding-bottom: 60px;
+    width: 80%;
+} 
+
+.About h1{
+    color: #e97946;
+}
+
+.About p {
+    color: rgb(61, 61, 61);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.Cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, 250px);
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.Cards div{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: auto;
+    border-radius: 12.5px;
+    background-color: rgba(255, 210, 160, 0.5);
+    transition: box-shadow 0.3s ease;
+    border: none;
+}
+
+.Cards img {
+    width: 30px;
+    margin: 20px;
+    margin-bottom: 10px;
+}
+.Cards h4{
+    margin: 0px 20px;
+}
+.Cards p {
+    font-size: 15px;
+    margin: 20px;
+    margin-top: 5px;
+}
+
+.Cards div:hover {
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.2);
+}
+
+
+.ProjectDescription{
+    border-radius: 0px 0px 10px 10px;
+    background-color: none;
+    flex: 1;
+    position: relative;
+    padding: 10px;
+}
+
+.ProjectDescription h2 {
+    margin: 20px auto;
+    color: rgb(50, 50, 50);
+}
+
+.ProjectDescription p{
+    color: rgb(60, 60, 60);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 .ProjectsContainer {
     display: flex;
     justify-content: space-evenly;
@@ -75,7 +179,6 @@
     padding: 10px 30px 30px 30px;
     margin-right: 0px;
     gap: 10px;
-
 }
 
 .Project{

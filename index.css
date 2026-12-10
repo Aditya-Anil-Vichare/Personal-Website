@@ -8,8 +8,8 @@
 .Intro img {
     margin: 45px;
     background-color: #E8825F;
-    padding: 20px;
     border-radius: 1000px;
+    width: 150px;
 }
 
 .Intro h1{
@@ -62,6 +62,7 @@
     background-color: rgb(40,40,40); 
     display: flex; 
     flex-direction: column;
+    padding: 25px 0px;
 }
 
 #Proj h1{    
@@ -73,24 +74,38 @@
 }
 
 .About {    
-    padding: 50px;
+    padding: 30px;
     padding-bottom: 60px;
+    padding-left: 50px;
     width: 80%;
 } 
 
 .About h1{
     color: #e97946;
+    width: 200px;
 }
 
 .About p {
     color: rgb(61, 61, 61);
 }
 
+.Skills {    
+    padding: 30px;
+    padding-bottom: 60px;
+    width: 90%;
+    padding-left: 50px;
+} 
 
+.Skills h1 {
+    padding-left: 10px;
+    color: #e97946;
+    width: 200px;
+}
 
 .Cards {
+    margin-top: 30px;
     display: grid;
-    grid-template-columns: repeat(auto-fill, 250px);
+    grid-template-columns: repeat(auto-fill, 270px);
     justify-content: space-between;
     gap: 20px;
 }
@@ -113,11 +128,13 @@
 }
 .Cards h4{
     margin: 0px 20px;
+    color: rgb(40,40,40);
 }
 .Cards p {
     font-size: 15px;
     margin: 20px;
     margin-top: 5px;
+    color: rgb(55, 55, 55);
 }
 
 .Cards div:hover {

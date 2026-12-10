@@ -16,13 +16,13 @@
 .AboutMe{
     display: flex;
     justify-content: center;
-    padding: 10px;
+    padding: 20px;
     margin: 25px;
-    border: 2.5px solid rgb(211, 120, 0);
-    border-radius: 20px;
+    border-radius: 25px;
     height: auto;
     width: 1000px;
-    max-height: 600px;
+    max-height: 500px;
+    background-color: rgba(255, 210, 160, 0.5);
 }
 .AboutText{
     display: flex;
@@ -30,7 +30,7 @@
     justify-content: space-between;
     margin-right: 10px;
     padding-right: 10px;
-    border-right: 2.5px solid rgb(211, 120, 0);
+    color: rgb(60, 60, 60);
 }
 
 .photo{
@@ -41,8 +41,7 @@
 
 .AboutMe img{
     width: 300px;
-    height: 400px;
-    border-radius: 10px;
+    border-radius: 1000px;
 }
 
 .AboutMe a{

@@ -7,7 +7,7 @@
     margin: 10px;
     padding: 0px;
 
-    color: rgb(60, 60, 60);
+    color: rgb(50, 50, 50);
 
     width: 200px;
     border-bottom: 5px solid #e88a5f;
@@ -46,11 +46,11 @@
 
 .AboutMe a{
     
-    color: black;
+    color: rgb(60, 60, 60);
 }
 
 .AboutMe a:hover{
-    color: rgb(60, 60, 60);
+    color: rgb(50, 50, 50);
 }
 
 p{
